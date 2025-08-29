@@ -1,0 +1,13 @@
+# Ignore everything in target directory
+target/
+
+# ...except the JAR files
+!target/*.jar
+!target/*/*.jar
+
+# Other ignores
+.git
+.gitignore
+README.md
+Dockerfile
+*.log
